@@ -5,4 +5,4 @@ Recursively change permissions of all subdirectories in a directory.
 - `find /path/to/base/dir -type d -exec chmod 755 {} +`
 
 Copy files matching some pattern, including subdirectories
-- `find src/ -type f -name "*.so" | xargs -i cp {} dst/{}`
+- `find src/ -type f -name "*.suffix" | xargs -i cp {} dst/`
