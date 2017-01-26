@@ -3,3 +3,6 @@ Mount Owl on Emu
 
 Recursively change permissions of all subdirectories in a directory. 
 - `find /path/to/base/dir -type d -exec chmod 755 {} +`
+
+Copy files matching some pattern, including subdirectories
+- `find src/ -type f -name "*.so" | xargs -i cp {} dst/{}`
