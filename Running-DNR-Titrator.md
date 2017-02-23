@@ -103,7 +103,7 @@ Alkalinity parameters are known to a high degree of certainty for the CRMs, so i
 
 - Transfer the csv file to a computer of your choice, or run the local R script Micah wrote to calculate TA from the csv file. In the line of the script you have to supply C, the concentration of the acid, located on the bottle and S, the salinity of the sample, for the CRM supplied by the UCSD CRM information site linked above. 
 
-![](https://github.com/seanb80/seanb80.github.io/blob/master/images/TAMachine/23.png?raw=true) 
+![](https://github.com/seanb80/seanb80.github.io/blob/master/images/TAMachine/24.png?raw=true) 
 
 - The script outputs a single number, a TA value. Our goal was ~2232, so we were close, but not within that 10 range we'd like.
 
