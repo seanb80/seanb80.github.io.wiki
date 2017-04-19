@@ -14,5 +14,5 @@ Copy file from remote computer to local computer over ssh (the converse works as
 - `scp username@ip.address:/directory/to/file.name local/directory/for/file.name`
 
 Count number of files in a directory recursively 
-- `find DIR_NAME -type f | wc -l
+- `find DIR_NAME -type f | wc -l`
 
