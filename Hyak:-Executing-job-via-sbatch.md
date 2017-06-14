@@ -1,6 +1,9 @@
 `sbatch` is the main execution command for the slurm scheduler. It spools up an execute node for long term or compute intensive tasks such as assemblies, blasts, or or other things of that nature. 
 
+`sbatch` can be run from a login node with the command `sbatch -p srlab -A srlab shell.script`
+
 `sbatch` requires a shell script to function, with two main parts, the header and the execute portion.
+
 ## The Header 
 
 <pre>
@@ -59,4 +62,3 @@ mkdir -p /scr/srlab/seanb80/plat_illu_tmp
 
 /gscratch/srlab/programs/platanus_1.2.4/platanus assemble -f /gscratch/srlab/data/OlyData/Illumina/trimmed/*.fq.fq -t 28 -k 20 -u 0.2 -o Oly_Out_ -m 500
 ```
-
