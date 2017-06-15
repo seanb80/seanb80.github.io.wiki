@@ -19,6 +19,7 @@ Build Node- For downloading and compiling software from external sources
 - Command to enter build node from Login node prompt `srun -p build --time=h:mm:ss --pty /bin/bash` 
 - Counts towards node allocation limit.
 - **Not** for compute power intensive tasks. 
+- There are a finite number of build nodes, so even if you have node allocation available, there may be a wait.
 
 Interactive Node- For testing, short run/low power tasks, and experimentation
 
